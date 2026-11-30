@@ -5,13 +5,21 @@ plugins {
 }
 
 android {
+<<<<<<<< HEAD:AEA1/LazyColumn/app/build.gradle.kts
     namespace = "org.insbaixcamp.lazycolumn"
+========
+    namespace = "org.insbaixcamp.bmijetpackcomposer"
+>>>>>>>> 7d88d9df195a90705ce7815927ee95e3a429fcc5:AEA1/AppFitness_Nou/AEA1/AppFitness_Nou/AEA1/BMI_Jetpack_Composer/app/build.gradle.kts
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
+<<<<<<<< HEAD:AEA1/LazyColumn/app/build.gradle.kts
         applicationId = "org.insbaixcamp.lazycolumn"
+========
+        applicationId = "org.insbaixcamp.bmijetpackcomposer"
+>>>>>>>> 7d88d9df195a90705ce7815927ee95e3a429fcc5:AEA1/AppFitness_Nou/AEA1/AppFitness_Nou/AEA1/BMI_Jetpack_Composer/app/build.gradle.kts
         minSdk = 24
         targetSdk = 37
         versionCode = 1
@@ -42,6 +50,7 @@ dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
+    implementation("androidx.compose.material:material-icons-extended")
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)

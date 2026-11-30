@@ -4,10 +4,17 @@
     <selectionStates>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
+<<<<<<<< HEAD:AEA1/LazyColumn/.idea/deploymentTargetSelector.xml
         <DropdownSelection timestamp="2026-11-09T18:07:08.082651700Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\Lluis\.android\avd\Medium_Phone.avd" />
+========
+        <DropdownSelection timestamp="2026-11-16T19:19:50.833851800Z">
+          <Target type="DEFAULT_BOOT">
+            <handle>
+              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\Lluis\.android\avd\Pixel_10a.avd" />
+>>>>>>>> 7d88d9df195a90705ce7815927ee95e3a429fcc5:.idea/deploymentTargetSelector.xml
             </handle>
           </Target>
         </DropdownSelection>
