@@ -6,8 +6,10 @@ import org.junit.Test
 
 class CalculadoraIMCUnitTest() {
 
+    // --- Activitat 1 ---
+
     @Test
-    fun testCalcularIMC_ValorsStandard() {
+    fun testCalcularIMC_standard() {
         val pes = 70.0
         val alçada = 170
         val imc = CalculadoraIMC.calcularImc(pes, alçada)
@@ -15,7 +17,7 @@ class CalculadoraIMCUnitTest() {
     }
 
     @Test
-    fun testCalcularIMC_AlçadaBaixa() {
+    fun testCalcularIMC_AlcadaBaixa() {
         val pes = 70.0
         val alçada = 100
         val imc = CalculadoraIMC.calcularImc(pes, alçada)
@@ -23,7 +25,7 @@ class CalculadoraIMCUnitTest() {
     }
 
     @Test
-    fun testCalcularIMC_AlçadaAlta() {
+    fun testCalcularIMC_AlcadaAlta() {
         val pes = 70.0
         val alçada = 250
         val imc = CalculadoraIMC.calcularImc(pes, alçada)
@@ -42,13 +44,13 @@ class CalculadoraIMCUnitTest() {
     }
 
     @Test
-    fun testCalcularIMC_PesZero() {
+    fun testCalcularIMC_PesAZero() {
         val imc = CalculadoraIMC.calcularImc(0.0, 170)
         assertEquals(0.0, imc, 0.0)
     }
 
     @Test
-    fun testCalcularIMC_AlçadaZeroOInvalida() {
+    fun testCalcularIMC_AlcadaZeroOInvalida() {
         // Alçada 0 o negativa no ha de provocar divisió per zero (divisió per 0 torna 0.0)
         val imcZero = CalculadoraIMC.calcularImc(70.0, 0)
         assertEquals(0.0, imcZero, 0.0)
@@ -78,68 +80,58 @@ class CalculadoraIMCUnitTest() {
 
     // --- Activitat 2: Exercici autònom (U01 - U05) ---
 
+    //01 -> 23,67
     @Test
-    fun calcularIMC_u01Pes72Coma5Alcada175_retorna23Coma67() {
-        // Arrange
+    fun calcularIMC_u01() {
         val pes = 72.5
         val alcada = 175
 
-        // Act
         val resultat = CalculadoraIMC.calcularImc(pes, alcada)
 
-        // Assert
         assertEquals(23.67, resultat, 0.000001)
     }
 
+    //02 -> 21,72
     @Test
-    fun calcularIMC_u02Pes65Alcada173_retorna21Coma72() {
-        // Arrange
+    fun calcularIMC_u02() {
         val pes = 65.0
         val alcada = 173
 
-        // Act
         val resultat = CalculadoraIMC.calcularImc(pes, alcada)
 
-        // Assert
         assertEquals(21.72, resultat, 0.000001)
     }
 
+    //03 -> 10000
     @Test
-    fun calcularIMC_u03Pes1Alcada1_retorna10000() {
-        // Arrange
+    fun calcularIMC_u03() {
         val pes = 1.0
         val alcada = 1
 
-        // Act
         val resultat = CalculadoraIMC.calcularImc(pes, alcada)
 
-        // Assert
         assertEquals(10000.0, resultat, 0.000001)
     }
 
+    //04 -> 0
     @Test
-    fun calcularIMC_u04Pes0Alcada0_retorna0() {
-        // Arrange
+    fun calcularIMC_u04() {
         val pes = 0.0
         val alcada = 0
 
-        // Act
         val resultat = CalculadoraIMC.calcularImc(pes, alcada)
 
-        // Assert
         assertEquals(0.0, resultat, 0.000001)
     }
 
+    //05 -> 0
     @Test
-    fun calcularIMC_u05PesNegatiuPròximAZeroAlcada180_retorna0() {
-        // Arrange
+    fun calcularIMC_u05() {
         val pes = -0.01
         val alcada = 180
 
-        // Act
         val resultat = CalculadoraIMC.calcularImc(pes, alcada)
 
-        // Assert
         assertEquals(0.0, resultat, 0.000001)
     }
 }
