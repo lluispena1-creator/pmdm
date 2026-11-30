@@ -17,4 +17,10 @@ plugins {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
-        go
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "LazyColumn"
+include(":app")

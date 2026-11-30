@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "668016164284",
+    "project_id": "lazycolumn-91573",
+    "storage_bucket": "lazycolumn-91573.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668016164284:android:3597f2ea586a376fdbffb9",
+        "android_client_info": {
+          "package_name": "org.insbaixcamp.lazycolumn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAn8at1iRx6uBgmkdehJDNmtL3tzSbqF5w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
